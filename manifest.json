@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "JSON 页面格式化器",
+  "version": "1.0.0",
+  "description": "一键格式化当前页面中的 JSON，支持语法高亮、节点折叠/展开和复制。",
+  "permissions": ["activeTab", "scripting"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "格式化当前 JSON 页面",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
